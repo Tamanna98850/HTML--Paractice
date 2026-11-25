@@ -1,0 +1,231 @@
+Section A – Multiple Choice Questions (5 Marks)
+<!--1. What does HTML stand for?
+A. Hyper Text Markup Language    #
+B. High Text Machine Language 
+C. Hyper Tool Multi Language 
+D. Home Text Markup Language 
+
+2. Which tag is used for the largest heading by default?
+A. <head> B. <h1> # C. <h6> D. <title>
+
+3. Which tag is used to create a hyperlink?
+A. <img> B. <link> C. <a> # D. <p> 
+
+4. Which attribute provides the image file path in an <img> tag?
+A. href B. src # C. alt D. title 
+
+5. Which tag creates a numbered list? 
+A. <ul> B. <li> C. <ol> # D. <list>-->
+            
+<!--Section B – Short Answer Questions (10 Marks)
+
+6. What is HTML? Write its full form. (2) 
+(Answer:)
+HTML stand for Hyper Text Markup Language.
+It is used to create and structure webpages.
+
+7. What is the difference between an HTML tag and an HTML element? (2)
+(Answer:)
+(HTML Tag:) A keyword written inside angle bracket.
+[Example:]<p></p>
+(HTML Element:)A complete structure containing opening tag,content and closing tag.
+[Example:]<p>Hello World</p>
+
+8. Write the purpose of the <head> and <body> tags. (2)
+(Answer:)
+(<head>:)Contains webpage information,title, metadata and links to css files.
+(<body>:)Contains the visible content of webpage ,headings,paragraphs,images,tables,links.
+
+9. Which tag creates a hyperlink? Write its basic syntax. (2)
+(Answer:)
+The <a> link create a hyperlink.
+(Syntax:)<a href="https://www.google.com">Visit Website</a>
+
+10. What is the difference between an ordered list and an unordered list? (2)
+(Answer:)
+(Ordered list:) Display items in numbers or letters.
+[Example:]
+<ol>
+    <li>HTML</li>
+    <li>CSS</li>
+</ol>
+(Unordered list:) Display items in bullet points.
+[Example:]
+<ul>
+    <li>Reading</li>
+    <li>Dancing</li>
+</ul>-->
+
+<!-- Section C – Output and Code Understanding (10 Marks) 
+
+11. What will be displayed in the browser when this code runs? (2) 
+<h1>Welcome</h1>
+<p>Learn HTML</p> 
+<p>Start Today</p> 
+(Correct code.)
+
+12. Find and correct any two mistakes in the following code. (3) 
+<html> 
+ <head>
+    <title>My Page</head> 
+ <body>
+     <h1>Hello 
+
+ </body> 
+</html>
+(Answer:)
+(Missing closing </title> tag.)
+(Missing closing </h1> tag.)
+
+13. Explain the purpose of the href attribute in an anchor tag and the src attribute in an image tag. (2) 
+(Answer:)
+(href:) Specifies the destination URL of a hyperlink.
+(src:) Specifies the path or location of an image file.
+[Example:]
+<a href="about.html">About Us</a>
+
+<img src="photo.jpg" alt="My Photo">
+
+14. Is this an absolute or relative link? Explain briefly. (3) 
+<a href="about.html">About Us</a>
+(Answer:) 
+This is a Relative Link because it specifies a file path relative to the current webpage, not a complete website URL. -->
+
+<!-- Section D – HTML Coding (15 Marks)  -->
+
+<!-- 15. Write a complete HTML document with the title “My First Webpage”, 
+one main heading, and two paragraphs. (5)  
+(Answer): -->
+<!-- <!DOCTYPE html>
+<html>
+    <head>
+        <title>My First Webpage</title>
+    </head>
+    <body>
+        <h1>Welcome To My Webpage</h1>
+        <p>My name is Tamanna Hooda.</p>
+        <p>I am learning HTML.</p>
+    </body>    
+</html> -->
+
+<!-- 16. Create an ordered list of five subjects and an unordered list of
+three hobbies on the same webpage. Add suitable headings. (5) -->
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>My Lists</title>
+</head>
+<body>
+
+    <h2>My Subjects</h2>
+
+    <ol>
+        <li>English</li>
+        <li>Mathematics</li>
+        <li>Science</li>
+        <li>Computer</li>
+        <li>Hindi</li>
+    </ol>
+
+    <h2>My Hobbies</h2>
+
+    <ul>
+        <li>Reading</li>
+        <li>Music</li>
+        <li>Drawing</li>
+    </ul>
+
+</body>
+</html> -->
+
+<!-- 17. Write HTML code to display an image named photo.jpg with 
+alternative text “My Photo”, and make the image open https://example.com when clicked. (5) -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Image</title>
+</head>
+<body>
+
+    <a href="https://example.com">
+        <img src="photo.jpg" alt="My Photo">
+    </a>
+
+</body>
+</html>
+
+<!-- Section E – Problem Solving (10 Marks)  -->
+
+<!-- 18. Create a student profile webpage containing: page title “Student Profile”, 
+your name as the main heading, a paragraph introducing yourself, a list of three skills,
+and an email link using the mailto: format. (5) -->
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Profile</title>
+    </head>
+    <body>
+        <h1>Hello! My name is Tamanna</h1>
+        <p>My name is Tamanna Hooda. I have completed 12th standerd. 
+            Currently I am pursuing UI/UX Designer course.
+        </p>
+        <h2>My Skills</h2>
+        <ul>
+            <li>Python</li>
+            <li>SQL</li>
+            <li>HTML</li>
+        </ul>
+        <a href="tamannahooda28@gmail.com">Contact Me</a>
+    </body>
+</html>
+
+
+<!-- 19. Create a table with three columns: Student Name, Subject, and Marks. Add a header row 
+and at least three student records. Use proper table tags. (3)  -->
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Marks</title>
+    </head>
+    <body>
+        <h1>Student Marks Table</h1>
+        <table border="1">
+
+            <tr>
+                <th>Student Name</th>
+                <th>Subject</th>
+                <th>Marks</th>
+            </tr>
+            <tr>
+                <td>Tamanna</td>
+                <td>Math</td>
+                <td>82</td>
+            </tr>
+
+            <tr>
+                <td>Priya</td>
+                <td>Science</td>
+                <td>82</td>
+            </tr>
+
+            <tr>
+                <td>Aman</td>
+                <td>Math</td>
+                <td>92</td>
+            </tr>
+
+        </table>
+    </body>
+</html>
+
+
+<!-- 20. A webpage uses <h1> for every heading. Explain why this may be poor document structure 
+and suggest a better heading order. (2) -->
+<h1>My Website</h1>
+
+<h2>About Us</h2>
+<h3>Our Mission</h3>
+
+<h2>Our Services</h2>
+<h3>Web Development</h3>
+

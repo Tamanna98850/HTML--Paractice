@@ -1,0 +1,127 @@
+<!--Q1. Student Marks Table
+Create an HTML table with the following columns: Roll No., Student Name, Course, and Marks.
+Add at least 5 student records.-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Table</title>
+</head>
+<body>
+
+    <h2>Student Details</h2>
+
+    <table border="1">
+    <tr>
+       <th>Roll NO.</th>
+       <th>Student Name</th>
+       <th>Course</th>
+       <th>Marks</th> 
+    </tr>
+    <tr>
+        <td>001</td>
+        <td>Tamanna</td>
+        <td>Html</td>
+        <td>82</td>   
+    </tr>
+    <tr>
+        <td>002</td>
+        <td>Priya</td>
+        <td>Python</td>
+        <td>80</td>
+    </tr>
+    <tr>
+        <td>003</td>
+        <td>Honey</td>
+        <td>CSS</td>
+        <td>81</td>
+    </tr>
+    <tr>
+        <td>004</td>
+        <td>Aman</td>
+        <td>Java</td>
+        <td>99</td>
+    </tr>
+    <tr>
+        <td>005</td>
+        <td>Shivani</td>
+        <td>Html</td>
+        <td>80</td>
+    </tr>
+</table>
+</body>
+</html>
+
+<!--Q2. Student Registration Form
+Create a student registration form containing Full Name, Email, Mobile Number, Date of Birth,
+Gender, and a Submit button.-->
+<!--basic code for form-->
+<!--<form>
+    <lable>Full Name:</lable>
+    <input type="text">
+    <br>
+
+    <label>Email:</label>
+    <input type="email">
+    <br>
+
+    <label>Mobile Number:</label>
+    <input type="mobile number">
+    <br>
+
+
+    <label>Date of Birth:</label>
+    <input type="date of birth">
+    <br>
+
+    <label>Gender:</label>
+    <input type="gender">
+    <br>
+    
+    <button type="submit">Submit</button>
+</form>-->
+
+<!--this is correct code -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+
+    <h2>Registration Form</h2>
+
+    <form>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="fullname">
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+        <br><br>
+
+        <label for="mobile">Mobile Number:</label>
+        <input type="tel" id="mobile" name="mobile">
+        <br><br>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label>
+        <br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+</body>
+</html>
